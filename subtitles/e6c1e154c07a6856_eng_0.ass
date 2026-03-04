@@ -1,0 +1,354 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 1920
+PlayResY: 1080
+Timer: 100.0
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,71,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,2,3,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:07.49,0:00:10.33,Default,,0,0,0,,[DOGS BARKING]
+Dialogue: 0,0:00:11.57,0:00:14.37,Default,,0,0,0,,[CHIMPANZEE SCREECHING]
+Dialogue: 0,0:00:14.45,0:00:16.85,Default,,0,0,0,,[GRUNTING]
+Dialogue: 0,0:00:18.81,0:00:21.01,Default,,0,0,0,,I THINK MY APPENDIX\NAND MY SPLEEN
+Dialogue: 0,0:00:21.09,0:00:22.45,Default,,0,0,0,,JUST SWITCHED PLACES.
+Dialogue: 0,0:00:22.89,0:00:25.73,Default,,0,0,0,,YOU WIMPS THINK YOU CAN\NTAKE DOWN ADONIS?
+Dialogue: 0,0:00:25.81,0:00:26.85,Default,,0,0,0,,BRING IT ON.
+Dialogue: 0,0:00:27.33,0:00:31.25,Default,,0,0,0,,DUDE, IT IS TOTALLY\NBRUNGED--BRANGED.
+Dialogue: 0,0:00:31.33,0:00:33.81,Default,,0,0,0,,OOH. BAD GRAMMAR.\NTHAT OUGHT TO SCARE HIM.
+Dialogue: 0,0:00:33.89,0:00:35.69,Default,,0,0,0,,TITANS, GO!
+Dialogue: 0,0:00:46.09,0:00:47.37,Default,,0,0,0,,[GRUNTS]
+Dialogue: 0,0:00:49.41,0:00:53.45,Default,,0,0,0,,[GRUNTS] YOU'RE JUST\NMAKING ME MORE RIPPED.
+Dialogue: 0,0:00:55.05,0:00:56.33,Default,,0,0,0,,[STARFIRE SHOUTS]
+Dialogue: 0,0:00:56.89,0:00:58.33,Default,,0,0,0,,[GRUNTING]
+Dialogue: 0,0:00:58.41,0:01:00.13,Default,,0,0,0,,NO PAIN, NO GAIN.
+Dialogue: 0,0:01:00.21,0:01:01.33,Default,,0,0,0,,[SCREAMS]
+Dialogue: 0,0:01:02.89,0:01:06.53,Default,,0,0,0,,[GRUNTING]
+Dialogue: 0,0:01:06.61,0:01:08.53,Default,,0,0,0,,[SHOUTS]
+Dialogue: 0,0:01:08.61,0:01:10.21,Default,,0,0,0,,LET... ME... GO.
+Dialogue: 0,0:01:10.93,0:01:12.53,Default,,0,0,0,,[PURRS]
+Dialogue: 0,0:01:12.61,0:01:14.93,Default,,0,0,0,,YOU'RE FEISTY.
+Dialogue: 0,0:01:20.13,0:01:22.81,Default,,0,0,0,,COME ON, BIG MAN!\NSHOW ME WHAT YOU GOT!
+Dialogue: 0,0:01:22.89,0:01:24.21,Default,,0,0,0,,SHOW ME WHAT YOU GOT!
+Dialogue: 0,0:01:26.57,0:01:28.01,Default,,0,0,0,,WELL, OKAY, THEN.
+Dialogue: 0,0:01:30.65,0:01:33.37,Default,,0,0,0,,NOBODY OUTMUSCLES ADONIS.
+Dialogue: 0,0:01:33.45,0:01:34.69,Default,,0,0,0,,OH, YEAH?
+Dialogue: 0,0:01:34.77,0:01:36.69,Default,,0,0,0,,WELL, MY MUSCLES\NMAY BE SMALL AND ROPY,
+Dialogue: 0,0:01:36.77,0:01:38.45,Default,,0,0,0,,BUT THEY'RE NOT--I MEAN--
+Dialogue: 0,0:01:38.53,0:01:39.89,Default,,0,0,0,,[SHOUTS]
+Dialogue: 0,0:01:47.97,0:01:49.09,Default,,0,0,0,,[SCREECHES]
+Dialogue: 0,0:01:51.57,0:01:52.97,Default,,0,0,0,,[G ROWLS]
+Dialogue: 0,0:01:55.81,0:01:57.69,Default,,0,0,0,,WHAT'S THE MATTER, WUSS?
+Dialogue: 0,0:01:57.77,0:02:00.41,Default,,0,0,0,,DON'T YOU KNOW\NHOW TO FIGHT LIKE A MAN?
+Dialogue: 0,0:02:00.49,0:02:03.45,Default,,0,0,0,,I'M NOT A MAN.\NI'M AN ANIMAL!
+Dialogue: 0,0:02:03.85,0:02:05.65,Default,,0,0,0,,[G ROWLS]
+Dialogue: 0,0:02:11.57,0:02:12.69,Default,,0,0,0,,[GRUNTS]
+Dialogue: 0,0:02:18.85,0:02:20.33,Default,,0,0,0,,[G ROWLS]
+Dialogue: 0,0:02:27.05,0:02:28.13,Default,,0,0,0,,[GASPS]
+Dialogue: 0,0:02:28.21,0:02:30.93,Default,,0,0,0,,BEAST BOY, CAREFUL.\NTHE CHEMICALS!
+Dialogue: 0,0:02:31.97,0:02:33.93,Default,,0,0,0,,[ADONIS GRUNTING]
+Dialogue: 0,0:02:36.97,0:02:38.33,Default,,0,0,0,,[GRUNTS]
+Dialogue: 0,0:02:41.21,0:02:44.09,Default,,0,0,0,,WHO'S THE TOUGH GUY NOW?
+Dialogue: 0,0:02:44.17,0:02:46.53,Default,,0,0,0,,UM, GOOD JOB.
+Dialogue: 0,0:02:46.61,0:02:48.17,Default,,0,0,0,,NICE INTENSITY.
+Dialogue: 0,0:02:48.25,0:02:51.13,Default,,0,0,0,,YEAH. HAVE ANY GOOD\NFREAK-OUTS LATELY?
+Dialogue: 0,0:02:51.69,0:02:54.57,Default,,0,0,0,,I JUST GOT SICK\NOF BEING PUSHED AROUND.
+Dialogue: 0,0:02:56.09,0:02:57.05,Default,,0,0,0,,[DOG GROWLS]
+Dialogue: 0,0:02:57.13,0:02:58.89,Default,,0,0,0,,[WHIMPERS]
+Dialogue: 0,0:03:08.05,0:03:09.81,Default,,0,0,0,,IJ' WHEN THERE'S TROUBLE {\i1}H'{\i0}
+Dialogue: 0,0:03:09.89,0:03:12.97,Default,,0,0,0,,IJ' YOU KNOW WHO TO CALL {\i1}H'{\i0}
+Dialogue: 0,0:03:13.93,0:03:15.45,Default,,0,0,0,,IJ' FROM THEIR TOWER IJ'
+Dialogue: 0,0:03:15.53,0:03:18.61,Default,,0,0,0,,IJ' THEY CAN SEE IT ALL H'
+Dialogue: 0,0:03:19.89,0:03:22.73,Default,,0,0,0,,H' WHEN THERE'S EVIL\NON THE ATTACK {\i1}H'{\i0}
+Dialogue: 0,0:03:22.81,0:03:25.29,Default,,0,0,0,,H' YOU CAN REST KNOWING\NTHEY GOT YOUR BACK {\i1}N'{\i0}
+Dialogue: 0,0:03:25.37,0:03:29.69,Default,,0,0,0,,IJ' BECAUSE WHEN THE WORLD\NNEEDS HEROES ON PATROL {\i1}H'{\i0}
+Dialogue: 0,0:03:29.77,0:03:32.05,Default,,0,0,0,,IJ' TEEN TITANS, GO! IJ'
+Dialogue: 0,0:03:33.73,0:03:37.77,Default,,0,0,0,,H' WITH THEIR SUPERPOWERS,\NTHEY UNITE N'
+Dialogue: 0,0:03:39.25,0:03:43.53,Default,,0,0,0,,IJ' NEVER MET A VILLAIN\NTHAT THEY LIKED H'
+Dialogue: 0,0:03:44.97,0:03:47.65,Default,,0,0,0,,IJ' THEY'VE GOT\NTHE BAD GUYS ON THE RUN {\i1}H'{\i0}
+Dialogue: 0,0:03:47.73,0:03:50.29,Default,,0,0,0,,IJ' THEY NEVER STOP\NTILL THE JOB GETS DONE {\i1}H'{\i0}
+Dialogue: 0,0:03:50.37,0:03:54.61,Default,,0,0,0,,IJ' BECAUSE WHEN THE WORLD\NIS LOSING ALL CONTROL IJ'
+Dialogue: 0,0:03:54.69,0:03:57.01,Default,,0,0,0,,IJ' TEEN TITANS, GO! IJ'
+Dialogue: 0,0:03:58.69,0:04:00.65,Default,,0,0,0,,H' 1, 2, 3, 4, GO! {\i1}N'{\i0}
+Dialogue: 0,0:04:00.73,0:04:02.05,Default,,0,0,0,,TEEN TITANS!
+Dialogue: 0,0:04:06.89,0:04:09.53,Default,,0,0,0,,[MOANING]
+Dialogue: 0,0:04:09.61,0:04:10.81,Default,,0,0,0,,[MEOWS]
+Dialogue: 0,0:04:11.77,0:04:13.73,Default,,0,0,0,,[PURRING]
+Dialogue: 0,0:04:14.45,0:04:15.45,Default,,0,0,0,,[YAWNS]
+Dialogue: 0,0:04:15.53,0:04:19.09,Default,,0,0,0,,HUH? WHY IS MY BED\NWAY UP THERE?
+Dialogue: 0,0:04:19.17,0:04:22.01,Default,,0,0,0,,DUDE, I SHOULD SLEEP\NON THE FLOOR MORE OFTEN.
+Dialogue: 0,0:04:22.09,0:04:23.69,Default,,0,0,0,,I FEEL GREAT...
+Dialogue: 0,0:04:23.77,0:04:26.33,Default,,0,0,0,,AND SOMETHING SMELLS AWESOME.
+Dialogue: 0,0:04:32.53,0:04:35.69,Default,,0,0,0,,[TIMER RINGING]
+Dialogue: 0,0:04:35.77,0:04:36.85,Default,,0,0,0,,[DING]
+Dialogue: 0,0:04:40.69,0:04:41.69,Default,,0,0,0,,[BEAST BOY]\NOOH!
+Dialogue: 0,0:04:44.89,0:04:46.33,Default,,0,0,0,,[BURPS]
+Dialogue: 0,0:04:46.77,0:04:51.85,Default,,0,0,0,,BEAST BOY,\NTHAT WAS HAM AND EGGS.
+Dialogue: 0,0:04:52.41,0:04:53.97,Default,,0,0,0,,SURE WAS.
+Dialogue: 0,0:04:54.05,0:04:55.65,Default,,0,0,0,,BUT YOU'RE A VEGETARIAN.
+Dialogue: 0,0:04:55.73,0:04:57.01,Default,,0,0,0,,NOT ANYMORE, DUDE.
+Dialogue: 0,0:04:57.09,0:04:59.49,Default,,0,0,0,,EVER SINCE I STOOD UP\NTO THAT LOSER ADONIS,
+Dialogue: 0,0:04:59.57,0:05:01.93,Default,,0,0,0,,I FEEL LIKE A NEW MAN,\NA REAL MAN,
+Dialogue: 0,0:05:02.01,0:05:04.57,Default,,0,0,0,,AND REAL MEN DON'T EAT TOFU.
+Dialogue: 0,0:05:05.57,0:05:06.89,Default,,0,0,0,,IT'S ALMOST NOON.
+Dialogue: 0,0:05:06.97,0:05:09.13,Default,,0,0,0,,YOU SHOULD GET SOME BREAKFAST.
+Dialogue: 0,0:05:10.37,0:05:12.69,Default,,0,0,0,,THAT WAS MY BREAKFAST.
+Dialogue: 0,0:05:15.37,0:05:20.13,Default,,0,0,0,,TWENTY-FIVE, 26, 27, 28.
+Dialogue: 0,0:05:20.21,0:05:21.05,Default,,0,0,0,,[SIGHS]
+Dialogue: 0,0:05:22.85,0:05:26.17,Default,,0,0,0,,[SCREECHING]
+Dialogue: 0,0:05:30.61,0:05:32.09,Default,,0,0,0,,[VROOM]
+Dialogue: 0,0:05:32.17,0:05:34.09,Default,,0,0,0,,[ACCORDION PLAYS]
+Dialogue: 0,0:05:35.21,0:05:36.73,Default,,0,0,0,,[EXPLOSION]
+Dialogue: 0,0:05:36.81,0:05:39.93,Default,,0,0,0,,FRIEND, MY MOST FAVORITE\NPROGRAM OF THE TELEVISION,
+Dialogue: 0,0:05:40.01,0:05:42.17,Default,,0,0,0,,{\i1}WORLD OF FUNGUS,{\i0}\NIS ABOUT TO {\i1}BEGIN.{\i0}
+Dialogue: 0,0:05:42.25,0:05:43.45,Default,,0,0,0,,MIGHT WE PLEASE WATCH?
+Dialogue: 0,0:05:43.53,0:05:44.53,Default,,0,0,0,,NO.
+Dialogue: 0,0:05:45.29,0:05:46.73,Default,,0,0,0,,BUT YOU ARE MERELY FLIPPING.
+Dialogue: 0,0:05:46.81,0:05:48.73,Default,,0,0,0,,ISAID NO!
+Dialogue: 0,0:05:49.25,0:05:50.21,Default,,0,0,0,,[BURPS]
+Dialogue: 0,0:05:50.29,0:05:53.49,Default,,0,0,0,,NOW, BE A GOOD GIRL\NAND GET ME ANOTHER ROOT BEER.
+Dialogue: 0,0:05:53.85,0:05:54.81,Default,,0,0,0,,HMPH.
+Dialogue: 0,0:05:54.89,0:05:56.09,Default,,0,0,0,,[YODELING ON TV]
+Dialogue: 0,0:05:59.21,0:06:02.49,Default,,0,0,0,,FIFTY-ONE, 52...
+Dialogue: 0,0:06:02.57,0:06:05.93,Default,,0,0,0,,[GROANING]
+Dialogue: 0,0:06:06.01,0:06:07.69,Default,,0,0,0,,FIFTY-THREE.
+Dialogue: 0,0:06:16.09,0:06:18.41,Default,,0,0,0,,[ROARS]
+Dialogue: 0,0:06:23.69,0:06:26.13,Default,,0,0,0,,DUDE, NO FAIR!\NYOU CAN'T DO THAT!
+Dialogue: 0,0:06:26.21,0:06:30.01,Default,,0,0,0,,I CAN, I DID, AND, BABY,\NTHAT'S WHY I'M GONNA WIN.
+Dialogue: 0,0:06:30.09,0:06:32.65,Default,,0,0,0,,[GRUNTS]\NTHAT'S WHAT YOU THINK!
+Dialogue: 0,0:06:33.89,0:06:37.69,Default,,0,0,0,,YO, MAN, CHILL.\NIT'S JUST A STUPID GAME.
+Dialogue: 0,0:06:38.09,0:06:40.17,Default,,0,0,0,,[GRUNTING]
+Dialogue: 0,0:06:43.05,0:06:44.29,Default,,0,0,0,,[SHOUTS]
+Dialogue: 0,0:06:44.85,0:06:47.81,Default,,0,0,0,,[PANTING]
+Dialogue: 0,0:06:47.89,0:06:48.97,Default,,0,0,0,,[SHOUTS]
+Dialogue: 0,0:07:01.57,0:07:02.57,Default,,0,0,0,,SORRY.
+Dialogue: 0,0:07:02.65,0:07:03.85,Default,,0,0,0,,YOU BETTER BE.
+Dialogue: 0,0:07:03.93,0:07:05.77,Default,,0,0,0,,WHY DON'T YOU LOOK\NWHERE YOU'RE GOING?
+Dialogue: 0,0:07:05.85,0:07:07.89,Default,,0,0,0,,ON SECOND THOUGHT,\NI'M NOT SORRY,
+Dialogue: 0,0:07:07.97,0:07:09.65,Default,,0,0,0,,AND YOU'RE A JERK.
+Dialogue: 0,0:07:13.05,0:07:15.77,Default,,0,0,0,,YOU KNOW, RAVEN,\NI'VE BEEN A REALLY NICE GUY
+Dialogue: 0,0:07:15.85,0:07:17.61,Default,,0,0,0,,FOR A REALLY LONG TIME.
+Dialogue: 0,0:07:17.69,0:07:20.57,Default,,0,0,0,,I'VE PUT UP WITH YOUR INSULTS\NAND YOUR ATTITUDE,
+Dialogue: 0,0:07:20.65,0:07:22.17,Default,,0,0,0,,AND I'VE HAD IT.
+Dialogue: 0,0:07:22.25,0:07:23.93,Default,,0,0,0,,CONSIDER THIS A WARNING.
+Dialogue: 0,0:07:24.01,0:07:25.25,Default,,0,0,0,,AS OF LAST NIGHT,
+Dialogue: 0,0:07:25.33,0:07:28.09,Default,,0,0,0,,MR. NICE GUY\NHAS LEFT THE BUILDING.
+Dialogue: 0,0:07:28.17,0:07:31.37,Default,,0,0,0,,IS THIS THE PART WHERE\NI'M SUPPOSED TO BE INTIMIDATED?
+Dialogue: 0,0:07:31.45,0:07:33.01,Default,,0,0,0,,NO. THIS IS!
+Dialogue: 0,0:07:33.09,0:07:34.61,Default,,0,0,0,,[G ROWLS]
+Dialogue: 0,0:07:36.61,0:07:38.05,Default,,0,0,0,,[ROBIN]\NBEAST BOY!
+Dialogue: 0,0:07:39.41,0:07:40.97,Default,,0,0,0,,LEAVE HER ALONE!
+Dialogue: 0,0:07:41.05,0:07:42.61,Default,,0,0,0,,WHAT'S GOTTEN INTO YOU, MAN?
+Dialogue: 0,0:07:42.69,0:07:46.01,Default,,0,0,0,,YOU ARE BEHAVING\NLIKE A ROYAL ZARBNARF.
+Dialogue: 0,0:07:54.65,0:07:57.13,Default,,0,0,0,,LOOK. THIS IS WHO I AM NOW.
+Dialogue: 0,0:07:57.21,0:07:59.33,Default,,0,0,0,,YOU GUYS DON'T LIKE IT? TOUGH.
+Dialogue: 0,0:07:59.85,0:08:01.89,Default,,0,0,0,,FINE. IF THIS IS\NHOW YOU WANT TO ACT,
+Dialogue: 0,0:08:01.97,0:08:03.33,Default,,0,0,0,,DO IT SOMEWHERE ELSE.
+Dialogue: 0,0:08:03.41,0:08:04.45,Default,,0,0,0,,NONE OF US ARE INTERESTED.
+Dialogue: 0,0:08:04.81,0:08:07.01,Default,,0,0,0,,[PANTING]
+Dialogue: 0,0:08:07.09,0:08:08.05,Default,,0,0,0,,[GRUNTS]
+Dialogue: 0,0:08:08.13,0:08:10.57,Default,,0,0,0,,[LAUGHS]\NTHAT'S WHAT {\i1}|{\i0} THOUGHT.
+Dialogue: 0,0:08:16.93,0:08:20.29,Default,,0,0,0,,ALWAYS MAKING FUN OF ME,\NAND WHEN I STAND UP FOR MYSELF,
+Dialogue: 0,0:08:20.37,0:08:22.33,Default,,0,0,0,,EVERYBODY'S ON HER SIDE!
+Dialogue: 0,0:08:22.41,0:08:23.69,Default,,0,0,0,,SHE'S THE JERK!
+Dialogue: 0,0:08:23.77,0:08:26.33,Default,,0,0,0,,NOBODY PUSHES ME AROUND, NOBODY!
+Dialogue: 0,0:08:26.41,0:08:29.37,Default,,0,0,0,,[GROANING]
+Dialogue: 0,0:08:29.65,0:08:31.37,Default,,0,0,0,,WHAT'S HAPPENING?
+Dialogue: 0,0:08:31.65,0:08:33.85,Default,,0,0,0,,[GROANING]
+Dialogue: 0,0:08:39.05,0:08:41.53,Default,,0,0,0,,[GROWLING]
+Dialogue: 0,0:08:45.81,0:08:48.89,Default,,0,0,0,,[HOWLS]
+Dialogue: 0,0:08:49.13,0:08:50.77,Default,,0,0,0,,WHO'S THERE?
+Dialogue: 0,0:08:55.01,0:08:55.97,Default,,0,0,0,,BEAST BOY?
+Dialogue: 0,0:08:56.05,0:08:57.61,Default,,0,0,0,,[GROWLING]
+Dialogue: 0,0:08:57.69,0:08:59.05,Default,,0,0,0,,[GASPS]
+Dialogue: 0,0:09:04.25,0:09:05.45,Default,,0,0,0,,[SNARLS]
+Dialogue: 0,0:09:11.93,0:09:13.77,Default,,0,0,0,,[RAVEN SCREAMS]
+Dialogue: 0,0:09:14.09,0:09:15.25,Default,,0,0,0,,RAVEN!
+Dialogue: 0,0:09:17.57,0:09:18.53,Default,,0,0,0,,SHE'S NOT IN HER ROOM.
+Dialogue: 0,0:09:18.61,0:09:20.33,Default,,0,0,0,,BEAST BOY?
+Dialogue: 0,0:09:27.93,0:09:29.85,Default,,0,0,0,,WHAT HAPPENED?
+Dialogue: 0,0:09:36.89,0:09:39.29,Default,,0,0,0,,ALL RIGHT, TEAM.\NWE'VE GOT TWO TITANS MISSING
+Dialogue: 0,0:09:39.37,0:09:40.49,Default,,0,0,0,,AND NO EXPLANATION.
+Dialogue: 0,0:09:40.57,0:09:42.73,Default,,0,0,0,,WE NEED ANSWERS,\NSO SPLIT UP.
+Dialogue: 0,0:09:48.85,0:09:51.37,Default,,0,0,0,,[G ROWLS]
+Dialogue: 0,0:09:54.25,0:09:55.29,Default,,0,0,0,,[GASPS]
+Dialogue: 0,0:09:55.85,0:09:59.85,Default,,0,0,0,,I HAVE SPOTTED SOMETHING,\NSOMETHING WITH CLAWS.
+Dialogue: 0,0:09:59.93,0:10:02.13,Default,,0,0,0,,{\i1}[CYBORG]\NSTEERING TO YOUR COORDINA TES.{\i0}
+Dialogue: 0,0:10:02.37,0:10:03.45,Default,,0,0,0,,TRACK IT, STARFIRE.
+Dialogue: 0,0:10:03.53,0:10:04.85,Default,,0,0,0,,WE'LL BE THERE\NAS SOON AS WE CAN.
+Dialogue: 0,0:10:05.81,0:10:06.77,Default,,0,0,0,,[TIRES SQUEAL]
+Dialogue: 0,0:10:09.41,0:10:10.61,Default,,0,0,0,,RAVEN.
+Dialogue: 0,0:10:10.69,0:10:12.69,Default,,0,0,0,,[ENGINE REVS]
+Dialogue: 0,0:10:12.77,0:10:13.97,Default,,0,0,0,,[TIRES SQUEAL]
+Dialogue: 0,0:10:21.65,0:10:23.09,Default,,0,0,0,,[TIRES SQUEAL]
+Dialogue: 0,0:10:29.53,0:10:30.97,Default,,0,0,0,,[TIRES SQUEAL]
+Dialogue: 0,0:10:31.49,0:10:33.53,Default,,0,0,0,,I LOST SIGHT\NOF WHATEVER THAT WAS...
+Dialogue: 0,0:10:35.69,0:10:37.29,Default,,0,0,0,,BUT I JUST GOT A LOCK ON RAVEN.
+Dialogue: 0,0:10:37.37,0:10:38.65,Default,,0,0,0,,SHE'S MOVING FAST.
+Dialogue: 0,0:10:44.33,0:10:45.93,Default,,0,0,0,,SHE WAS HERE JUST A SECOND AGO.
+Dialogue: 0,0:10:46.01,0:10:48.17,Default,,0,0,0,,NO. SHE WAS DOWN THERE.
+Dialogue: 0,0:10:49.61,0:10:52.09,Default,,0,0,0,,THE SIGNAL'S COMING\NFROM UNDERGROUND.
+Dialogue: 0,0:10:59.65,0:11:01.77,Default,,0,0,0,,RAVEN STOPPED,\NAND SHE'S CLOSE BY.
+Dialogue: 0,0:11:01.85,0:11:02.89,Default,,0,0,0,,COME ON.
+Dialogue: 0,0:11:02.97,0:11:04.65,Default,,0,0,0,,[BEEPING]
+Dialogue: 0,0:11:12.41,0:11:14.41,Default,,0,0,0,,[BEEPING ACCELERATES]
+Dialogue: 0,0:11:17.89,0:11:21.73,Default,,0,0,0,,OH. I WISH TO KNOW THAT OUR FRIENDS\NARE OKAY NOW, PLEASE.
+Dialogue: 0,0:11:21.81,0:11:22.85,Default,,0,0,0,,JOIN THE CLUB.
+Dialogue: 0,0:11:22.93,0:11:24.97,Default,,0,0,0,,I CAN'T EVEN FIND B.B.'s SIGNAL.
+Dialogue: 0,0:11:25.05,0:11:26.89,Default,,0,0,0,,IT'S NOT BEAST BOY\NI'M WORRIED ABOUT.
+Dialogue: 0,0:11:26.97,0:11:28.49,Default,,0,0,0,,[HOWL ECHOING]
+Dialogue: 0,0:11:28.81,0:11:30.41,Default,,0,0,0,,I CAN'T LOCATE THE SOURCE.
+Dialogue: 0,0:11:30.49,0:11:31.53,Default,,0,0,0,,THEN SPLIT UP.
+Dialogue: 0,0:11:59.69,0:12:01.37,Default,,0,0,0,,BEAST BOY.
+Dialogue: 0,0:12:01.45,0:12:03.13,Default,,0,0,0,,LTHINK Y'ALL\NBETTER GET OVER HERE.
+Dialogue: 0,0:12:03.21,0:12:04.57,Default,,0,0,0,,ON MY WAY.
+Dialogue: 0,0:12:08.57,0:12:09.77,Default,,0,0,0,,LOOK.
+Dialogue: 0,0:12:09.85,0:12:11.85,Default,,0,0,0,,[GROWLING]
+Dialogue: 0,0:12:22.17,0:12:23.13,Default,,0,0,0,,[CYBORG]\NRAVEN!
+Dialogue: 0,0:12:23.45,0:12:24.41,Default,,0,0,0,,[GASPS]
+Dialogue: 0,0:12:28.65,0:12:30.01,Default,,0,0,0,,ATTACK!
+Dialogue: 0,0:12:31.93,0:12:32.85,Default,,0,0,0,,[GRUNTS]
+Dialogue: 0,0:12:33.73,0:12:36.05,Default,,0,0,0,,[GROWLING]
+Dialogue: 0,0:12:36.13,0:12:37.13,Default,,0,0,0,,[GRUNTS]
+Dialogue: 0,0:12:37.21,0:12:38.73,Default,,0,0,0,,[GRUNTING]
+Dialogue: 0,0:12:42.65,0:12:44.49,Default,,0,0,0,,[SHOUTS]
+Dialogue: 0,0:12:45.57,0:12:47.69,Default,,0,0,0,,[SNARLING]
+Dialogue: 0,0:12:52.93,0:12:54.37,Default,,0,0,0,,[SHOUTS]
+Dialogue: 0,0:12:56.33,0:12:57.89,Default,,0,0,0,,[ROARS]
+Dialogue: 0,0:13:05.17,0:13:06.17,Default,,0,0,0,,[SCREAMS]
+Dialogue: 0,0:13:06.77,0:13:07.73,Default,,0,0,0,,[ROARS]
+Dialogue: 0,0:13:14.41,0:13:16.17,Default,,0,0,0,,[YOWLS]
+Dialogue: 0,0:13:18.17,0:13:19.09,Default,,0,0,0,,[GASPS]
+Dialogue: 0,0:13:19.17,0:13:20.65,Default,,0,0,0,,NO.
+Dialogue: 0,0:13:21.05,0:13:23.69,Default,,0,0,0,,[GROANS]\NWHERE AM n
+Dialogue: 0,0:13:23.77,0:13:25.29,Default,,0,0,0,,[GROANS]
+Dialogue: 0,0:13:27.29,0:13:30.05,Default,,0,0,0,,WHY'S EVERYBODY LOOKING\NAT ME LIKE THAT?
+Dialogue: 0,0:13:36.61,0:13:37.85,Default,,0,0,0,,[CYBORG]\Ns|-||z's ALIVE,
+Dialogue: 0,0:13:37.93,0:13:39.49,Default,,0,0,0,,BUT SHE'S IN SOME KIND\NOF TRANCE.
+Dialogue: 0,0:13:39.57,0:13:40.81,Default,,0,0,0,,[ROBIN]\Ns|-||z's HEALING HERSELF.
+Dialogue: 0,0:13:41.09,0:13:44.05,Default,,0,0,0,,AND YOU'RE TELLING ME\NI DID THAT TO HER?
+Dialogue: 0,0:13:44.13,0:13:45.77,Default,,0,0,0,,THAT'S IMPOSSIBLE.
+Dialogue: 0,0:13:45.85,0:13:47.21,Default,,0,0,0,,WE FOUND YOU WITH HER.
+Dialogue: 0,0:13:47.29,0:13:49.01,Default,,0,0,0,,NO. I WOULDN'T.
+Dialogue: 0,0:13:49.09,0:13:52.13,Default,,0,0,0,,I MEAN, WE HAD A FIGHT,\NBUT I WOULD NEVER--
+Dialogue: 0,0:13:52.21,0:13:54.17,Default,,0,0,0,,SHE WAS IN YOUR TEETH.
+Dialogue: 0,0:13:54.25,0:13:55.93,Default,,0,0,0,,THAT'S A LIE!
+Dialogue: 0,0:13:59.45,0:14:02.29,Default,,0,0,0,,I'M GOING TO ASK YOU\NTO KEEP YOUR VOICE DOWN.
+Dialogue: 0,0:14:08.97,0:14:11.41,Default,,0,0,0,,WHAT'S HAPPENING TO ME?
+Dialogue: 0,0:14:11.49,0:14:13.81,Default,,0,0,0,,I'M PICKING UP TRACES\NOF RECOMBINANT DNA.
+Dialogue: 0,0:14:16.29,0:14:17.45,Default,,0,0,0,,IT'S NOT HUMAN.
+Dialogue: 0,0:14:17.53,0:14:18.77,Default,,0,0,0,,THE CHEMICALS AT THE LAB?
+Dialogue: 0,0:14:19.01,0:14:20.09,Default,,0,0,0,,BECAUSE OF THE SHAPESHIFTING,
+Dialogue: 0,0:14:20.17,0:14:22.73,Default,,0,0,0,,HIS GENETIC CODE\NWAS ALWAYS UNSTABLE.
+Dialogue: 0,0:14:22.81,0:14:25.77,Default,,0,0,0,,MAYBE IT'S JUST\NFINALLY FALLING APART.
+Dialogue: 0,0:14:25.85,0:14:29.73,Default,,0,0,0,,RAVEN? SHE'S GONNA BE\NALL RIGHT, ISN'T SHE?
+Dialogue: 0,0:14:29.81,0:14:32.13,Default,,0,0,0,,I MEAN, SHE'S NOT MOVING.
+Dialogue: 0,0:14:33.13,0:14:34.53,Default,,0,0,0,,WHAT HAVE I DONE?
+Dialogue: 0,0:14:34.61,0:14:36.49,Default,,0,0,0,,YOU NEED TO TELL ME\NWHAT HAPPENED.
+Dialogue: 0,0:14:36.57,0:14:39.61,Default,,0,0,0,,ITOLD YOU.\NI DON'T REMEMBER ANY OF IT.
+Dialogue: 0,0:14:39.69,0:14:41.73,Default,,0,0,0,,WE HAD THAT ARGUMENT,\NI WENT TO MY ROOM,
+Dialogue: 0,0:14:41.81,0:14:44.01,Default,,0,0,0,,IWAS ANGRY,\NAND THEN NOTHING.
+Dialogue: 0,0:14:44.09,0:14:47.65,Default,,0,0,0,,CLAWS, A SCREAM, NOTHING.
+Dialogue: 0,0:14:48.05,0:14:50.33,Default,,0,0,0,,CLAWS AND A SCREAM\NISN'T NOTHING.
+Dialogue: 0,0:14:50.41,0:14:51.57,Default,,0,0,0,,WHAT ELSE?
+Dialogue: 0,0:14:51.65,0:14:52.97,Default,,0,0,0,,THAT'S ALL.
+Dialogue: 0,0:14:53.05,0:14:54.97,Default,,0,0,0,,NO, IT ISN'T.\NYOU HAVE TO FOCUS.
+Dialogue: 0,0:14:55.05,0:14:56.33,Default,,0,0,0,,IAM.
+Dialogue: 0,0:14:56.41,0:14:57.93,Default,,0,0,0,,YOU HAVE TO REMEMBER.
+Dialogue: 0,0:14:58.01,0:14:59.25,Default,,0,0,0,,I'M TRYING!
+Dialogue: 0,0:14:59.33,0:15:00.77,Default,,0,0,0,,TRY HARDER.
+Dialogue: 0,0:15:00.85,0:15:02.05,Default,,0,0,0,,IF YOU CAN'T TELL ME\NWHAT HAPPENED,
+Dialogue: 0,0:15:02.13,0:15:03.81,Default,,0,0,0,,I HAVE TO ASSUME THE WORST.
+Dialogue: 0,0:15:03.89,0:15:07.89,Default,,0,0,0,,I HAVE TO PUT YOU IN JAIL.\NYOU NEED TO REMEMBER.
+Dialogue: 0,0:15:07.97,0:15:09.33,Default,,0,0,0,,I CAN'T!
+Dialogue: 0,0:15:10.25,0:15:12.69,Default,,0,0,0,,[GROANING]
+Dialogue: 0,0:15:13.33,0:15:14.53,Default,,0,0,0,,BEAST BOY!
+Dialogue: 0,0:15:14.61,0:15:15.77,Default,,0,0,0,,NO.
+Dialogue: 0,0:15:15.85,0:15:17.57,Default,,0,0,0,,GET AWAY FROM ME.
+Dialogue: 0,0:15:17.65,0:15:19.13,Default,,0,0,0,,WHAT |S..
+Dialogue: 0,0:15:19.21,0:15:21.21,Default,,0,0,0,,[GROANING]
+Dialogue: 0,0:15:26.29,0:15:28.13,Default,,0,0,0,,[ROARS]
+Dialogue: 0,0:15:29.49,0:15:30.49,Default,,0,0,0,,[GASPS]
+Dialogue: 0,0:15:34.21,0:15:35.21,Default,,0,0,0,,[ROARS]
+Dialogue: 0,0:15:39.77,0:15:41.61,Default,,0,0,0,,[GROWLING]
+Dialogue: 0,0:15:42.21,0:15:43.61,Default,,0,0,0,,[G ROWLS]
+Dialogue: 0,0:15:49.41,0:15:50.61,Default,,0,0,0,,BEAST BOY, NO!
+Dialogue: 0,0:15:51.97,0:15:52.97,Default,,0,0,0,,[BOTH GRUNT]
+Dialogue: 0,0:15:54.81,0:15:56.01,Default,,0,0,0,,[SHOUTS]
+Dialogue: 0,0:15:56.61,0:15:58.05,Default,,0,0,0,,[G ROWLS]
+Dialogue: 0,0:16:00.57,0:16:02.09,Default,,0,0,0,,BRING HIM DOWN.
+Dialogue: 0,0:16:02.17,0:16:03.05,Default,,0,0,0,,[SHOUTS]
+Dialogue: 0,0:16:07.61,0:16:08.97,Default,,0,0,0,,[SHOUTS]
+Dialogue: 0,0:16:14.37,0:16:16.29,Default,,0,0,0,,LEAVE HER ALONE!
+Dialogue: 0,0:16:16.37,0:16:18.69,Default,,0,0,0,,[GRUNTING]
+Dialogue: 0,0:16:22.97,0:16:24.01,Default,,0,0,0,,[SHOUTS]
+Dialogue: 0,0:16:25.65,0:16:27.57,Default,,0,0,0,,SLEEP TIGHT.
+Dialogue: 0,0:16:28.81,0:16:29.93,Default,,0,0,0,,[SNARLS]
+Dialogue: 0,0:16:42.05,0:16:43.69,Default,,0,0,0,,[SNARLS]
+Dialogue: 0,0:16:48.97,0:16:51.05,Default,,0,0,0,,GUARD RAVEN\NIN CASE HE COMES BACK.
+Dialogue: 0,0:16:51.13,0:16:52.65,Default,,0,0,0,,LET'S GO.
+Dialogue: 0,0:17:06.73,0:17:09.41,Default,,0,0,0,,[HOWLS]
+Dialogue: 0,0:17:11.61,0:17:12.69,Default,,0,0,0,,[TIRES SQUEAL]
+Dialogue: 0,0:17:15.77,0:17:18.53,Default,,0,0,0,,I KNOW YOU'RE IN THERE, B.\NDON'T MAKE ME DO IT.
+Dialogue: 0,0:17:18.61,0:17:20.61,Default,,0,0,0,,[GROWLING]
+Dialogue: 0,0:17:24.73,0:17:26.77,Default,,0,0,0,,[WHIMPERING]
+Dialogue: 0,0:17:38.77,0:17:40.17,Default,,0,0,0,,[TIRES SQUEAL]
+Dialogue: 0,0:17:47.01,0:17:48.09,Default,,0,0,0,,SORRY, BEAST BOY.
+Dialogue: 0,0:17:49.85,0:17:52.45,Default,,0,0,0,,[HOWLING]
+Dialogue: 0,0:17:53.81,0:17:54.85,Default,,0,0,0,,[GASPS]
+Dialogue: 0,0:17:56.93,0:17:58.81,Default,,0,0,0,,[GROANS]
+Dialogue: 0,0:17:58.89,0:18:00.13,Default,,0,0,0,,BEAST BOY.
+Dialogue: 0,0:18:00.21,0:18:04.01,Default,,0,0,0,,REST. YOU ARE SAFE.\NHE CAN NO LONGER HARM YOU.
+Dialogue: 0,0:18:04.37,0:18:07.77,Default,,0,0,0,,HE DIDN'T HURT ME.\NHE SAVED ME.
+Dialogue: 0,0:18:08.37,0:18:09.89,Default,,0,0,0,,FROM WHAT?
+Dialogue: 0,0:18:11.29,0:18:13.57,Default,,0,0,0,,[GROWLING]
+Dialogue: 0,0:18:23.53,0:18:25.29,Default,,0,0,0,,DON'T MOVE.
+Dialogue: 0,0:18:28.13,0:18:29.29,Default,,0,0,0,,JUST CHILL, MAN.
+Dialogue: 0,0:18:29.37,0:18:30.81,Default,,0,0,0,,IT DOESN'T HAVE TO\NGO DOWN LIKE THIS.
+Dialogue: 0,0:18:33.13,0:18:35.45,Default,,0,0,0,,WHEN I MOVE, HIT HIM\NWITH EVERYTHING YOU'VE GOT.
+Dialogue: 0,0:18:37.05,0:18:38.81,Default,,0,0,0,,[GROWLING]
+Dialogue: 0,0:18:40.09,0:18:41.25,Default,,0,0,0,,NOW!
+Dialogue: 0,0:18:41.33,0:18:42.45,Default,,0,0,0,,[GRUNTS]
+Dialogue: 0,0:18:42.73,0:18:44.37,Default,,0,0,0,,[GROWLING]
+Dialogue: 0,0:18:44.45,0:18:46.09,Default,,0,0,0,,THERE'S TWO OF THESE THINGS?
+Dialogue: 0,0:18:51.25,0:18:52.81,Default,,0,0,0,,[BOOM]
+Dialogue: 0,0:19:09.45,0:19:10.97,Default,,0,0,0,,[SNARLING]
+Dialogue: 0,0:19:19.77,0:19:20.85,Default,,0,0,0,,[GRUNTS]
+Dialogue: 0,0:19:42.01,0:19:44.61,Default,,0,0,0,,[HOWLS]
+Dialogue: 0,0:20:14.69,0:20:15.97,Default,,0,0,0,,[GROANS]
+Dialogue: 0,0:20:21.85,0:20:22.93,Default,,0,0,0,,[ROBIN]\NBEAST BOY!
+Dialogue: 0,0:20:23.01,0:20:23.97,Default,,0,0,0,,[GROANS]
+Dialogue: 0,0:20:24.05,0:20:27.49,Default,,0,0,0,,[GROANING]
+Dialogue: 0,0:20:28.17,0:20:29.89,Default,,0,0,0,,ADONIS.
+Dialogue: 0,0:20:37.21,0:20:41.85,Default,,0,0,0,,SO HE WAS THE ONE\NWHO HURT YOU, RIGHT? NOT ME?
+Dialogue: 0,0:20:41.93,0:20:44.05,Default,,0,0,0,,[RAVEN] HE BROKE INTO THE TOWER\NTO ATTACK YOU
+Dialogue: 0,0:20:44.13,0:20:46.33,Default,,0,0,0,,AND WOUND UP ATTACKING ME, TOO.
+Dialogue: 0,0:20:46.41,0:20:49.45,Default,,0,0,0,,UGH. I CAN'T BELIEVE\NlATE MEAT.
+Dialogue: 0,0:20:49.53,0:20:52.41,Default,,0,0,0,,I ACTED LIKE A JERK.\NI'M SORRY.
+Dialogue: 0,0:20:52.49,0:20:54.01,Default,,0,0,0,,YOU WEREN'T YOURSELF.
+Dialogue: 0,0:20:54.09,0:20:57.65,Default,,0,0,0,,CYBORG SAYS THE CHEMICALS\NAT THE LAB MESSED WITH MY DNA,
+Dialogue: 0,0:20:57.73,0:21:00.17,Default,,0,0,0,,UNLEASHED SOMETHING PRIMAL.
+Dialogue: 0,0:21:00.25,0:21:02.93,Default,,0,0,0,,AND HE GAVE YOU AN ANTIDOTE.\NYOU'RE BETTER NOW.
+Dialogue: 0,0:21:03.01,0:21:06.97,Default,,0,0,0,,YEAH, BUT THAT THING,\NTHAT BEAST,
+Dialogue: 0,0:21:07.05,0:21:10.85,Default,,0,0,0,,IT CAME FROM INSIDE ME,\NAND IT'S STILL THERE.
+Dialogue: 0,0:21:10.93,0:21:11.97,Default,,0,0,0,,I CAN FEEL IT.
+Dialogue: 0,0:21:12.05,0:21:13.29,Default,,0,0,0,,GOOD.
+Dialogue: 0,0:21:15.09,0:21:18.21,Default,,0,0,0,,IF IT WASN'T FOR THAT BEAST,\NI MIGHT NOT BE HERE RIGHT NOW.
+Dialogue: 0,0:21:18.49,0:21:21.73,Default,,0,0,0,,HAVING THAT THING INSIDE\NDOESN'T MAKE YOU AN ANIMAL.
+Dialogue: 0,0:21:21.81,0:21:24.77,Default,,0,0,0,,KNOWING WHEN TO LET IT OUT\NIS WHAT MAKES YOU A MAN.
+Dialogue: 0,0:21:25.73,0:21:31.17,Default,,0,0,0,,HMM. MAYBE YOU SHOULD\NCALL ME BEASTMAN FROM NOW ON.
+Dialogue: 0,0:21:31.97,0:21:35.57,Default,,0,0,0,,WE'RE HAVING A MOMENT HERE.\NDON'T RUIN IT.
+Dialogue: 0,0:21:36.13,0:21:37.57,Default,,0,0,0,,[BEAST BOY]\NBEASTDUDE?
+Dialogue: 0,0:21:37.65,0:21:38.85,Default,,0,0,0,,[RAVEN GROANS]
+Dialogue: 0,0:21:52.25,0:21:55.25,Default,,0,0,0,,IJ' T-E-E-N T-I-T-A-N-S H"
+Dialogue: 0,0:21:55.33,0:21:56.93,Default,,0,0,0,,IJ' TEEN TITANS {\i1}H'{\i0}
+Dialogue: 0,0:21:57.01,0:21:58.17,Default,,0,0,0,,IJ' LET'S GO IJ'
+Dialogue: 0,0:21:58.25,0:22:01.01,Default,,0,0,0,,IJ' T-E-E-N T-I-T-A-N-S... N'
+Dialogue: 0,0:22:02.45,0:22:03.53,Default,,0,0,0,,IJ' LET'S GO IJ'
+Dialogue: 0,0:22:03.61,0:22:06.33,Default,,0,0,0,,IJ' T-E-E-N T-I-T-A-N-S H"
+Dialogue: 0,0:22:06.41,0:22:07.97,Default,,0,0,0,,IJ' TEEN TITANS {\i1}H'{\i0}
+Dialogue: 0,0:22:08.05,0:22:09.97,Default,,0,0,0,,IJ' LET'S GO IJ'
